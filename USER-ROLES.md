@@ -11,6 +11,13 @@ db.user.insert({'username': 'charlie', 'password': 'charlie','admin':false,'isau
 db.user.insert({'username': 'dan', 'password': 'dan','admin':false,'isauthor':false})
 db.user.insert({'username': 'admin', 'password': 'admin','admin':true,'isauthor':false})
 
+User Role Descriptions
+1. alice, bob and dan are normal users using Insta book
+2. charlie is an author who can create a book
+3. admin has admin power to do crud on books and users
+4. unlogged in user can just search for books. 
+He gets a pop up to log in when he tries to follow a user, bookmark or review a book
+
 USER ROLE 1:
 1. Click on login button on the top nav bar
 2. Enter username and password as alice and alice
@@ -38,8 +45,39 @@ Follow 'dan', 'bob' and 'charlie'
   Now navigate to profile page you will see the bookmarked books
 7. Click on logout
 
+USER ROLE 2: bob
+1. Log in with credentials of bob
+2. in the profile page you can see that she is followed by Alice
+3. You can perform all the functions performed by user role alice
 
+USER ROLE 3: charlie who is an author
+1. Log in with credentials of charlie
+2. in the profile page you can see that she is followed by Alice
+3. You can perform all the functions performed by user role alice and bob
+4. In nav bar click on Author button. This button is visible only when you are logged in as author
+5. Enter book name description and url. click on create book. A new book will be created.
+   You can click on delete icon to delete the book or click on edit icon
+   Once you click on edit icon the book fields will be populated. You can then enter updated info and click on update book
 
+USER ROLE 4: admin
+1. Log in with credentials of admin
+2. You can perform all the functions performed by user role alice and bob
+4. In nav bar click on admin button. This button is visible only when you are logged in as admin
+5. Here you will see 2 partitions to the screen one for users and other for books
+   CRUD OPERATIONS for BOOK
+Enter book name description and url. click on create book. A new book will be created.
+   You can click on delete icon to delete the book or click on edit icon
+   Once you click on edit icon the book fields will be populated. You can then enter updated info and click on update book
+
+CRUD OPERATIONS FOR USER
+Perform actions similar to the actions mentioned above for performing crud operations on user
+
+UNLOGGEDIN USER:
+When the user is not logged in Profile button is not visible
+He can go on landing page but cannot follow users. Clicking on follow button gives a pop up
+of login
+He can search for books. 
+He gets a pop up to log in when he tries to bookmark or review a book
 
 
 
