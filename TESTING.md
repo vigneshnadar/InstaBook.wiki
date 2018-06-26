@@ -15,7 +15,21 @@ In the following section of profile page you can view dan bob and charlie
 **Use Case 6 - Bookmark and add review to book**
 Now go to home and click on either search books or find more of any of the books You will be redirected to search page Search for 'Harry Potter'. A list of harry potter books will appear Click on any one of them. You will see details of the book. Click on Bookmark button. Enter some text in review box and click on add review. You will see the reviews immediately. Now navigate to profile page you will see the bookmarked books
 
-Use Case 8 - admin crud
+**Use Case 8 -create user**
+**Use Case 9 - list user**
+**Use Case 10 - update user**
+**Use Case11 - remove user**
+Log in with credentials of admin
+You can perform all the functions performed by user role alice and bob
+In nav bar click on admin button. This button is visible only when you are logged in as admin
+Here you will see 2 partitions to the screen one for users and other for books CRUD OPERATIONS for BOOK Enter book name description and url. click on create book. A new book will be created. You can click on delete icon to delete the book or click on edit icon Once you click on edit icon the book fields will be populated. You can then enter updated info and click on update book
+
+**User case 12- Author creates book**
+Log in with credentials of charlie
+in the profile page you can see that she is followed by Alice
+You can perform all the functions performed by user role alice and bob
+In nav bar click on Author button. This button is visible only when you are logged in as author
+Enter book name description and url. click on create book. A new book will be created. You can click on delete icon to delete the book or click on edit icon Once you click on edit icon the book fields will be populated. You can then enter updated info and click on update book
 
 
 
